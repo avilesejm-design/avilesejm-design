@@ -2,7 +2,7 @@
 
 I'm a teacher and learning designer who builds web tools for schools. I've spent 10+ years teaching EFL in bilingual schools, and most of what I build now comes out of problems I ran into directly: planning lessons at midnight, watching a coordinator try to check a lesson plan in the five minutes she had between classes, a new hire trying to learn the school's Eco Code from a slide deck nobody actually reads, a class going sideways because the Wi-Fi died halfway through.
 
-I don't come from a CS background. I come from a classroom. I picked up JavaScript, Supabase and the rest of it because I kept running into things I wanted to fix and didn't want to wait for someone else to build them.
+I don't have a CS background — I came up through the classroom. I picked up JavaScript, Supabase and the rest of it because I kept running into things I wanted to fix and didn't want to wait for someone else to build them.
 
 ## What I've built
 
