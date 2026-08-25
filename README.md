@@ -1,175 +1,31 @@
-﻿# Hi, I'm Eleazar 👋
+﻿# Hi, I'm Eleazar
 
-## Learning Technology Specialist
+I'm a teacher and learning designer who builds web tools for schools. I've spent 10+ years teaching EFL in bilingual schools, and most of what I build now comes out of problems I ran into directly: planning lessons at midnight, watching a coordinator try to check a lesson plan in the five minutes she had between classes, a new hire trying to learn the school's Eco Code from a slide deck nobody actually reads, a class going sideways because the Wi-Fi died halfway through.
 
-**Instructional Design · Learning UX · Educational Systems · AI · Digital Transformation**
+I don't come from a CS background. I come from a classroom. I picked up JavaScript, Supabase and the rest of it because I kept running into things I wanted to fix and didn't want to wait for someone else to build them.
 
-I bridge **education, UX and technology** to design and build practical digital solutions for learning.
+## What I've built
 
-With **10+ years of experience in bilingual/EFL education**, I understand educational processes from the inside — from classroom needs and assessment to curriculum, teacher workflows and learner experience.
+**PUD Workspace.** An internal tool I built at the bilingual school where I currently teach, where planning documents were living in scattered Word files nobody could search or reuse from one year to the next. It's a lesson planning tool built around the school's EpC (Understanding by Design) framework — a single HTML file with Supabase authentication and per-user planning history. I used it myself to put together a full secondary-level literature unit, mapped to the school's own EpC coding system, to make sure it held up under a real planning workload and not just a demo case.
 
-I combine that domain knowledge with **instructional design, UX, AI, web development and digital systems** to turn educational problems into functional digital solutions.
+**Sendero de Bienvenida.** Another internal tool built for that same school, where new staff were getting onboarded through a slide deck and a folder of PDFs that almost nothing stuck to. It's an onboarding platform that's live in production now — 5 topics, 17 steps, each one gated by a quiz you actually have to pass, no "mark as complete" button to fake your way through. Progress and XP are tracked through Supabase, with real login. The first version of the quizzes turned out too easy — mostly elimination-style questions you could guess — so I'm rewriting them as applied scenarios instead. Still in progress.
 
----
+**El Zar de las Webs.** My freelance web dev work. Built and shipped buenfrio.com.ar for a client, hosted on Netlify with DNS through DonWeb, and I'm currently putting together a proposal for a management system with e-commerce for another client.
 
-## What I Do
+**English Level Tracker.** A gamified English placement test. Questions adapt as you answer, and getting a set number wrong in a row stops your progress instead of just totaling a score at the end.
 
-### 🎓 Education & Learning
+**Master Catalog.** A basic online store prototype — product catalog, categories and a browsing/search flow, built to work out store structure and navigation before taking it further.
 
-- English Language Teaching
-- Instructional Design
-- Curriculum & Assessment
-- Understanding by Design / EpC
-- Differentiated & Inclusive Learning
-- Educational Technology
+**AI Persona Chat Platform.** A chat interface where you pick a well-known persona and talk to it. The prompt keeps the model locked into that character for the whole conversation instead of breaking out of it.
 
-### 🧠 Learning Experience & UX
+## What I'm building next
 
-- Learning UX
-- Learner-centered design
-- Cognitive load reduction
-- Adaptive learning
-- Information architecture
-- Educational product design
-- User flows & prototyping
+Andamio is my EdTech venture. It focuses on planning, onboarding, coordination and school management workflows that usually end up scattered across documents, spreadsheets and disconnected systems.
 
-### 🤖 AI & Digital Systems
+## Tools I use
 
-- AI-powered learning experiences
-- LLM-based applications
-- AI-assisted instructional design
-- Digital workflows
-- Educational dashboards
-- Knowledge management
-- School management systems
+JavaScript · HTML/CSS · Supabase · PostgreSQL · Node.js · Git · Netlify · Vercel
 
-### 💻 Technical Implementation
+## Get in touch
 
-- JavaScript
-- Node.js
-- HTML / CSS
-- Supabase
-- PostgreSQL
-- JSON-based architectures
-- APIs
-- Git / GitHub
-- Netlify / Vercel
-
----
-
-# Featured Projects
-
-## 🎭 AI Persona Chat Platform
-
-**UX / L&D · AI · Node.js · LLMs**
-
-An immersive AI chat experience designed for educational interaction.
-
-The project explores how AI personas can be used to create more engaging learning experiences while keeping the underlying architecture reusable and maintainable.
-
-**Focus:** AI · Learning UX · Interaction Design · LLMs · Node.js · JSON Architecture
-
----
-
-## 🧠 English Level Tracker
-
-**Adaptive Assessment · JavaScript · Supabase**
-
-An adaptive English assessment platform designed around learner experience.
-
-The system explores adaptive questioning, progress tracking and data-driven assessment workflows.
-
-**Focus:** Adaptive Assessment · Learning UX · JavaScript · Supabase · Real-Time Data
-
----
-
-## 📚 Master Catalog
-
-**Educational Resource Management · Information Architecture · Search UX**
-
-A prototype for organizing and managing large-scale educational resources.
-
-The system focuses on structured categorization, fast search and efficient access to content for instructional-design workflows.
-
-**Focus:** Information Architecture · Search · Educational Content · Resource Management
-
----
-
-## 🏫 Educational Management Systems
-
-**EdTech · School Workflows · AI · Digital Transformation**
-
-A broader digital-systems initiative focused on connecting fragmented educational processes into a coherent digital environment.
-
-Current concepts include:
-
-- Teacher workspaces
-- Curriculum and lesson planning
-- Institutional information
-- Dashboards
-- AI-assisted planning
-- Educational resources
-- Knowledge management
-- Digital school workflows
-
-The goal is to transform everyday school processes into connected, practical digital systems.
-
----
-
-# How I Work
-
-I believe educational technology should not start with technology.
-
-It should start with the **problem**.
-
-My approach combines:
-
-**Understand → Design → Prototype → Test → Improve**
-
-I use a lean implementation philosophy: build the smallest useful solution, validate the experience and progressively add complexity where it creates real value.
-
----
-
-# The Intersection
-
-My work sits at the intersection of:
-
-**Education + UX + AI + Digital Systems**
-
-This allows me to approach a project from both sides:
-
-> I understand the educational problem **and** I can help design and build the digital solution.
-
----
-
-# Currently Exploring
-
-- AI for Education
-- Learning Experience Design
-- Educational Product Development
-- Digital Transformation in Schools
-- AI-assisted Instructional Design
-- Learning Analytics
-- Educational Systems Architecture
-- L&D Technology
-
----
-
-# Open To
-
-I'm interested in opportunities and collaborations involving:
-
-**EdTech · Learning Technology · Instructional Design · L&D · Learning Experience Design · AI for Learning · Digital Transformation · Educational Systems**
-
----
-
-## Let's Connect
-
-📧 **cuentadecanal99@gmail.com**
-
-💻 **GitHub:** [https://github.com/avilesejm-design](https://github.com/avilesejm-design)
-
----
-
-> **I understand the classroom, design the learning experience, and build the digital system behind it.**
-
+📧 avilesejm@gmail.com
